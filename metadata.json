@@ -1,0 +1,6 @@
+{
+  "name": "The Haters Joke — Book & Audiobook Studio",
+  "description": "Expanded 51,890-word edition of The Haters Joke by Walusimbi Leon with covers, 4-part audiobook scripts, YouTube metadata, and Kokoro TTS video workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
